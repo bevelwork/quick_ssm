@@ -1,6 +1,6 @@
 module github.com/bevelwork/quick_ssm
 
-go 1.24.4
+go 1.25
 
 require (
 	github.com/aws/aws-sdk-go-v2/config v1.32.16
@@ -22,5 +22,5 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/signin v1.0.10 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.30.16 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.35.20 // indirect
-	github.com/aws/smithy-go v1.28.1 // indirect
+	github.com/aws/smithy-go v1.31.2 // indirect
 )
